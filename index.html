@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Introduction to General Histology — Review Quiz (15 MCQs)</title>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --ink:#111827;
+      --muted:#6b7280;
+      --accent:#2563eb;
+      --navy:#1e3a8a;
+      --ok:#16a34a;
+      --error:#dc2626;
+      --card:#f7f7f8;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; color:var(--ink); background:var(--bg); line-height:1.5;}
+    header{padding:16px 12px 6px; text-align:center;}
+    .logo{display:flex; justify-content:center;}
+    .logo img{height:76px; width:auto; object-fit:contain;}
+    .u,.f,.t{margin:6px 0 0; color:var(--navy); font-weight:800; line-height:1.2;}
+    .u{font-size:clamp(1.1rem,2.2vw,1.5rem);}
+    .f{font-size:clamp(1.05rem,2vw,1.3rem);}
+    .t{font-size:clamp(1.15rem,2.6vw,1.6rem);}
+    .sub{margin:4px 0 0; color:var(--muted);}
+    main{max-width:950px; margin:16px auto 100px; padding:0 12px 24px;}
+    .card{background:var(--card); border-radius:var(--radius); padding:16px; margin:12px 0; box-shadow:0 1px 2px rgba(0,0,0,.06);}
+    .q{font-weight:700; margin:0 0 6px;}
+    .stem{margin:0 0 6px;}
+    .options label{display:block; padding:8px 10px; border:1px solid #e5e7eb; border-radius:10px; margin:8px 0; background:#fff; cursor:pointer;}
+    .options input[type="radio"]{margin-right:8px; transform:translateY(1px);}
+    .perq{margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;}
+    button{appearance:none; border:none; border-radius:12px; padding:10px 16px; font-weight:700; cursor:pointer; background:var(--accent); color:#fff;}
+    button.ghost{background:#fff; color:#111827; border:1px solid #e5e7eb;}
+    button:disabled{opacity:.55; cursor:not-allowed;}
+    .feedback{display:none; margin-top:8px; padding:10px 12px; border-left:4px solid transparent; background:#fff; border-radius:10px;}
+    .correct{border-left-color:var(--ok);}
+    .incorrect{border-left-color:var(--error);}
+    .score{font-weight:800; margin-top:10px; text-align:center;}
+    footer{max-width:950px; margin:0 auto 24px; padding:0 12px; color:var(--muted); font-size:.9rem; text-align:center;}
+    .mini{display:inline-block; padding:2px 8px; border-radius:999px; font-size:.8rem; margin-left:6px; border:1px solid #e5e7eb; background:#fff; color:#111827;}
+    .global{position:sticky; bottom:0; left:0; right:0; background:rgba(255,255,255,.96); border-top:1px solid #e5e7eb; padding:12px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="./logo-ISU.jpg" alt="ISU Logo"></div>
+    <div class="u">University of Ibn Sinna</div>
+    <div class="f">Faculty of Medicine</div>
+    <div class="t">Introduction to General Histology — Review Quiz</div>
+    <p class="sub">Review the first lecture with 15 multiple-choice questions. </p>
+  </header>
+
+  <main id="quiz">
+
+    <!-- Q1 -->
+    <section class="card" data-correct="c">
+      <p class="q">Q1. Definition</p>
+      <p class="stem">Which option best defines <em>histology</em>?</p>
+      <div class="options">
+        <label><input type="radio" name="q1" value="a"> Study of gross anatomical structures visible to the naked eye</label>
+        <label><input type="radio" name="q1" value="b"> Study of biochemical reactions within cells</label>
+        <label><input type="radio" name="q1" value="c"> Study of the microscopic structure of cells and tissues</label>
+        <label><input type="radio" name="q1" value="d"> Study of population-level disease patterns</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q1">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>C</strong>. Histology analyzes the microanatomy of cells and tissues to explain organ function and disease.</div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="card" data-correct="a">
+      <p class="q">Q2. Levels of Organization</p>
+      <p class="stem">Choose the correct sequence from simple to complex.</p>
+      <div class="options">
+        <label><input type="radio" name="q2" value="a"> Cells → Tissues → Organs → Systems → Organism</label>
+        <label><input type="radio" name="q2" value="b"> Tissues → Cells → Systems → Organs → Organism</label>
+        <label><input type="radio" name="q2" value="c"> Organs → Tissues → Cells → Systems → Organism</label>
+        <label><input type="radio" name="q2" value="d"> Cells → Organs → Tissues → Systems → Organism</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q2">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>A</strong>. This hierarchy underlies how tissue structure integrates into organ function.</div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="card" data-correct="d">
+      <p class="q">Q3. Tissue Types</p>
+      <p class="stem">Which list correctly names the four basic tissue types?</p>
+      <div class="options">
+        <label><input type="radio" name="q3" value="a"> Epithelial, glandular, stromal, muscular</label>
+        <label><input type="radio" name="q3" value="b"> Epithelial, connective, blood, immune</label>
+        <label><input type="radio" name="q3" value="c"> Epidermal, cartilaginous, muscular, neural</label>
+        <label><input type="radio" name="q3" value="d"> Epithelial, connective, muscle, nervous</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q3">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>D</strong>. All organs are combinations of these four tissues.</div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="card" data-correct="b">
+      <p class="q">Q4. Light vs Electron Microscopy</p>
+      <p class="stem">A key advantage of electron microscopy over light microscopy is:</p>
+      <div class="options">
+        <label><input type="radio" name="q4" value="a"> Ability to observe living cells directly over hours</label>
+        <label><input type="radio" name="q4" value="b"> Much higher resolution allowing visualization of ultrastructure</label>
+        <label><input type="radio" name="q4" value="c"> Requirement for thicker sections improving contrast</label>
+        <label><input type="radio" name="q4" value="d"> Color images without staining</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q4">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>B</strong>. EM achieves ~0.1&nbsp;nm resolution, revealing organelles and membranes.</div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="card" data-correct="a">
+      <p class="q">Q5. Processing Sequence</p>
+      <p class="stem">Which step immediately follows <em>dehydration</em> during routine tissue processing?</p>
+      <div class="options">
+        <label><input type="radio" name="q5" value="a"> Clearing</label>
+        <label><input type="radio" name="q5" value="b"> Fixation</label>
+        <label><input type="radio" name="q5" value="c"> Embedding</label>
+        <label><input type="radio" name="q5" value="d"> Sectioning</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q5">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>A</strong>. Clearing replaces alcohol with an organic solvent (e.g., xylene) to permit infiltration by paraffin.</div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="card" data-correct="c">
+      <p class="q">Q6. Staining</p>
+      <p class="stem">In H&amp;E staining, hematoxylin predominantly colors which structure?</p>
+      <div class="options">
+        <label><input type="radio" name="q6" value="a"> Collagen fibers</label>
+        <label><input type="radio" name="q6" value="b"> Mitochondrial cristae</label>
+        <label><input type="radio" name="q6" value="c"> Nuclei</label>
+        <label><input type="radio" name="q6" value="d"> Lipid droplets</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q6">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>C</strong>. Hematoxylin is basophilic, binding nucleic acids and staining nuclei blue-purple.</div>
+    </section>
+
+    <!-- Q7 -->
+    <section class="card" data-correct="d">
+      <p class="q">Q7. Epithelium Basics</p>
+      <p class="stem">A hallmark of epithelial tissue is that it is:</p>
+      <div class="options">
+        <label><input type="radio" name="q7" value="a"> Highly vascular with abundant matrix</label>
+        <label><input type="radio" name="q7" value="b"> Composed mainly of fibroblasts</label>
+        <label><input type="radio" name="q7" value="c"> Separated from connective tissue by a thick capsule only</label>
+        <label><input type="radio" name="q7" value="d"> Avascular sheets of tightly packed cells on a basement membrane</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q7">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>D</strong>. Epithelia are avascular; nutrition diffuses from underlying connective tissue across the basement membrane.</div>
+    </section>
+
+    <!-- Q8 -->
+    <section class="card" data-correct="b">
+      <p class="q">Q8. Simple vs Stratified</p>
+      <p class="stem">“Simple epithelium” is defined as:</p>
+      <div class="options">
+        <label><input type="radio" name="q8" value="a"> Multiple layers of similar cells</label>
+        <label><input type="radio" name="q8" value="b"> One cell layer thick with all cells on the basement membrane</label>
+        <label><input type="radio" name="q8" value="c"> Pseudostratified arrangement with varying nuclei levels</label>
+        <label><input type="radio" name="q8" value="d"> Epithelium specialized for secretion only</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q8">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>B</strong>. All cells contact the basement membrane in simple epithelia.</div>
+    </section>
+
+    <!-- Q9 -->
+    <section class="card" data-correct="a">
+      <p class="q">Q9. Locations</p>
+      <p class="stem">Simple squamous epithelium is best suited for:</p>
+      <div class="options">
+        <label><input type="radio" name="q9" value="a"> Rapid diffusion and filtration</label>
+        <label><input type="radio" name="q9" value="b"> Protection from abrasion</label>
+        <label><input type="radio" name="q9" value="c"> Stretching with variable surface area</label>
+        <label><input type="radio" name="q9" value="d"> Active protein secretion</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q9">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>A</strong>. Found in alveoli and endothelium, its thin cells facilitate gas exchange and filtration.</div>
+    </section>
+
+    <!-- Q10 -->
+    <section class="card" data-correct="c">
+      <p class="q">Q10. Connective Tissue Components</p>
+      <p class="stem">Which is a principal fiber type produced by fibroblasts?</p>
+      <div class="options">
+        <label><input type="radio" name="q10" value="a"> Keratin</label>
+        <label><input type="radio" name="q10" value="b"> Actin</label>
+        <label><input type="radio" name="q10" value="c"> Collagen</label>
+        <label><input type="radio" name="q10" value="d"> Tubulin</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q10">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>C</strong>. Collagen fibers provide tensile strength; elastic and reticular fibers are also common.</div>
+    </section>
+
+    <!-- Q11 -->
+    <section class="card" data-correct="d">
+      <p class="q">Q11. Muscle Tissue</p>
+      <p class="stem">Which muscle type is involuntary and non‑striated?</p>
+      <div class="options">
+        <label><input type="radio" name="q11" value="a"> Skeletal muscle</label>
+        <label><input type="radio" name="q11" value="b"> Cardiac muscle</label>
+        <label><input type="radio" name="q11" value="c"> Skeletal and cardiac muscle</label>
+        <label><input type="radio" name="q11" value="d"> Smooth muscle</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q11">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>D</strong>. Smooth muscle is involuntary and lacks striations; found in viscera and vessels.</div>
+    </section>
+
+    <!-- Q12 -->
+    <section class="card" data-correct="b">
+      <p class="q">Q12. Nervous Tissue</p>
+      <p class="stem">Neuroglia primarily function to:</p>
+      <div class="options">
+        <label><input type="radio" name="q12" value="a"> Generate action potentials</label>
+        <label><input type="radio" name="q12" value="b"> Support, insulate, and protect neurons</label>
+        <label><input type="radio" name="q12" value="c"> Store glycogen and release glucose</label>
+        <label><input type="radio" name="q12" value="d"> Form contractile units</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q12">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>B</strong>. Glial cells maintain homeostasis, myelinate axons, and provide metabolic support.</div>
+    </section>
+
+    <!-- Q13 -->
+    <section class="card" data-correct="a">
+      <p class="q">Q13. Basement Membrane</p>
+      <p class="stem">The basement membrane is produced by:</p>
+      <div class="options">
+        <label><input type="radio" name="q13" value="a"> Epithelial cells and underlying connective tissue</label>
+        <label><input type="radio" name="q13" value="b"> Only epithelial cells</label>
+        <label><input type="radio" name="q13" value="c"> Only fibroblasts</label>
+        <label><input type="radio" name="q13" value="d"> Smooth muscle cells</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q13">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>A</strong>. Basal lamina (epithelium) plus reticular lamina (connective tissue) form the basement membrane.</div>
+    </section>
+
+    <!-- Q14 -->
+    <section class="card" data-correct="c">
+      <p class="q">Q14. Artifact Recognition</p>
+      <p class="stem">Tissue folds and knife marks most likely reflect issues during:</p>
+      <div class="options">
+        <label><input type="radio" name="q14" value="a"> Fixation</label>
+        <label><input type="radio" name="q14" value="b"> Dehydration</label>
+        <label><input type="radio" name="q14" value="c"> Sectioning</label>
+        <label><input type="radio" name="q14" value="d"> Mounting</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q14">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>C</strong>. Imperfect microtomy causes folds, chatter, or tears; recognizing artifacts prevents misinterpretation.</div>
+    </section>
+
+    <!-- Q15 -->
+    <section class="card" data-correct="d">
+      <p class="q">Q15. Clinical Link</p>
+      <p class="stem">Cigarette smoke exposure in bronchi most commonly induces:</p>
+      <div class="options">
+        <label><input type="radio" name="q15" value="a"> Hypertrophy of ciliated cells</label>
+        <label><input type="radio" name="q15" value="b"> Atrophy of fibroblasts</label>
+        <label><input type="radio" name="q15" value="c"> Keratinization of transitional epithelium</label>
+        <label><input type="radio" name="q15" value="d"> Squamous metaplasia of pseudostratified ciliated epithelium</label>
+      </div>
+      <div class="perq"><button class="checkBtn" data-name="q15">Check Answer</button></div>
+      <div class="feedback">Correct: <strong>D</strong>. Irritation leads to squamous metaplasia, reducing cilia and impairing mucociliary clearance.</div>
+    </section>
+
+    <section class="card">
+      <p class="q">Your Results</p>
+      <div id="summary" class="sub">Submit each question to see feedback. The score updates live.</div>
+      <div id="key" style="display:none;"></div>
+    </section>
+  </main>
+
+  <div class="global">
+    <button id="showKey" class="ghost">Show Answer Key</button>
+    <button id="resetBtn" class="ghost">Reset Quiz</button>
+    <div id="liveScore" class="score">Score: 0/15</div>
+  </div>
+
+  <footer>
+    <p>Quiz Programming &amp; Interactive Design: <strong>Dr. Salaheldin Terair</strong> <span class="mini">Developer</span></p>
+    <p>For any queries please, contact <a href="mailto:easylearn.umst@gmail.com">easylearn.umst@gmail.com</a></p>
+  </footer>
+
+  <script>
+    (function(){
+      const cards = Array.from(document.querySelectorAll('main section.card'));
+      const live = document.getElementById('liveScore');
+      const showKey = document.getElementById('showKey');
+      const keyBox = document.getElementById('key');
+      const resetBtn = document.getElementById('resetBtn');
+      let total = cards.filter(c=>c.dataset.correct).length;
+      let correctCount = 0;
+
+      function update(){ live.textContent = `Score: ${correctCount}/${total}`; }
+
+      function lock(card){
+        card.querySelectorAll('input[type="radio"]').forEach(r=>r.disabled=true);
+        const b = card.querySelector('.checkBtn'); if(b){ b.disabled=true; b.textContent='Checked'; }
+      }
+
+      cards.forEach((card, idx) => {
+        const btn = card.querySelector('.checkBtn');
+        const name = btn ? btn.dataset.name : null;
+        const fb = card.querySelector('.feedback');
+        if(!btn || !name) return;
+        btn.disabled = true;
+        card.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener('change', ()=> btn.disabled=false));
+        btn.addEventListener('click', () => {
+          const chosen = (card.querySelector('input[name="'+name+'"]:checked')||{}).value;
+          const correct = (card.dataset.correct||'').toLowerCase();
+          if(!chosen){ fb.style.display='block'; fb.className='feedback incorrect'; fb.textContent='Please select an option.'; return; }
+          if(chosen === correct){
+            if(!card.dataset.counted){ correctCount++; update(); card.dataset.counted = '1'; }
+            fb.style.display='block'; fb.className='feedback correct'; fb.innerHTML = '✅ Correct. ' + fb.innerHTML;
+          }else{
+            fb.style.display='block'; fb.className='feedback incorrect'; fb.innerHTML = '❌ Incorrect. ' + fb.innerHTML;
+          }
+          lock(card);
+          const next = cards[idx+1]; if(next) next.scrollIntoView({behavior:'smooth', block:'start'});
+        });
+      });
+
+      showKey.addEventListener('click', () => {
+        let out = '<strong>Answer Key</strong><ol>';
+        cards.forEach((c,i)=>{ if(c.dataset.correct){ out += `<li>Q${i+1}: <strong>${(c.dataset.correct||'').toUpperCase()}</strong></li>`; } });
+        out += '</ol>';
+        keyBox.innerHTML = out; keyBox.style.display='block';
+        window.scrollTo({top: document.body.scrollHeight, behavior:'smooth'});
+      });
+
+      resetBtn.addEventListener('click', () => {
+        correctCount = 0; update(); keyBox.style.display='none'; keyBox.innerHTML='';
+        cards.forEach(c=>{
+          delete c.dataset.counted;
+          c.querySelectorAll('input[type="radio"]').forEach(r=>{ r.checked=false; r.disabled=false; });
+          const fb = c.querySelector('.feedback'); if(fb){ fb.style.display='none'; fb.className='feedback'; }
+          const b = c.querySelector('.checkBtn'); if(b){ b.disabled=true; b.textContent='Check Answer'; }
+        });
+        window.scrollTo({top:0, behavior:'smooth'});
+      });
+
+      update();
+    })();
+  </script>
+</body>
+</html>
